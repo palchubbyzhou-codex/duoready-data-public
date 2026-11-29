@@ -259,15 +259,18 @@
   "store": "US",
   "category": "utilities",
   "status": "adapted",
-  "adaptation_en": null,
-  "adaptation_zh": null,
+  "adaptation_en": "Featured in the App Store 'Great apps on iPhone Duo' collection: a weather clock widget with living isometric cityscapes that change with the time and weather of each city.",
+  "adaptation_zh": "入选 App Store「Great apps on iPhone Duo」合集：天气时钟小组件，呈现随时间和天气变化的立体等距城市景观。",
   "editorial_score": 3,
-  "highlights": [],
+  "highlights": [
+   "Featured in the App Store 'Great apps on iPhone Duo' collection",
+   "Weather clock widget with living isometric cityscapes"
+  ],
   "listed_on_site": true,
   "source_name": "App Store: Great apps on iPhone Duo collection",
   "source_url": "https://apps.apple.com/us/story/id6820646846",
   "credibility_tier": "verified",
-  "date_verified": "2026-10-27"
+  "date_verified": "2026-11-29"
  },
  {
   "slug": "deck-man",
@@ -1887,15 +1890,17 @@
   "store": "CN",
   "category": "education",
   "status": "adapted",
-  "adaptation_en": null,
-  "adaptation_zh": null,
+  "adaptation_en": "Apple's App Store event for CapWords, titled 'CapWords is iPhone Duo ready!', describes the Duo experience: 'Unfold iPhone Duo and CapWords opens with it. Point at anything. The word appears beside it, in your new language.' No further layout detail is published.",
+  "adaptation_zh": "App Store 为 CapWords 设立的活动页标题为「CapWords is iPhone Duo ready!」，其描述写道：展开 iPhone Duo，CapWords 随之打开；对准任何物品，单词就会出现在它旁边、以你正在学习的新语言呈现。未公布更多布局细节。",
   "editorial_score": 3,
-  "highlights": [],
+  "highlights": [
+   "App Store event: 'CapWords is iPhone Duo ready!' — unfold Duo and the word appears beside the object you point at"
+  ],
   "listed_on_site": true,
-  "source_name": "App Store — Great Apps and Games on iPhone Duo (story collection)",
-  "source_url": "https://apps.apple.com/us/story/id6820639500",
+  "source_name": "CapWords: AI Language Tutor - App Store (US)",
+  "source_url": "https://apps.apple.com/us/app/capwords-ai-language-tutor/id6738896465",
   "credibility_tier": "verified",
-  "date_verified": "2026-10-27"
+  "date_verified": "2026-11-29"
  },
  {
   "slug": "tide",
@@ -2048,15 +2053,18 @@
   "store": "CN",
   "category": "productivity",
   "status": "adapted",
-  "adaptation_en": null,
-  "adaptation_zh": null,
+  "adaptation_en": "App Store release notes v2.7.0 state iPhone Duo adaptation (per the iPhone Duo Ready Apps aggregator). Coverage of iOS 27.3 beta 2 also lists Grow among the adapted health and meditation apps. No layout detail is published.",
+  "adaptation_zh": "2.7.0 版 App Store 更新说明写明 iPhone Duo 适配（据 iPhone Duo Ready Apps 聚合站）；iOS 27.3 beta 2 相关报道亦将 Grow 列为已适配的健康冥想类 App。未公布布局细节。",
   "editorial_score": 3,
-  "highlights": [],
+  "highlights": [
+   "2.7.0 App Store release notes: iPhone Duo adaptation (per aggregator)",
+   "Listed among adapted health and meditation apps in iOS 27.3 beta 2 coverage"
+  ],
   "listed_on_site": true,
   "source_name": "iPhone Duo Ready Apps (aggregator quoting App Store release notes v2.7.0)",
   "source_url": "https://iphoneapplicationlist.com/iphone-duo-apps/",
   "credibility_tier": "reported",
-  "date_verified": "2026-10-27"
+  "date_verified": "2026-11-29"
  },
  {
   "slug": "jd",
@@ -9951,5 +9959,258 @@
   "source_url": null,
   "credibility_tier": "verified",
   "date_verified": "2026-11-28"
+ },
+ {
+  "slug": "world-simulation-drive-fly",
+  "name_en": "World Simulation: Drive & Fly",
+  "name_zh": null,
+  "aliases": [
+   "World Simulation"
+  ],
+  "store": "US",
+  "category": "games",
+  "status": "adapted",
+  "adaptation_en": "Version 1.5.0 (2026-11-29) release notes add 'Laptop mode for iPhone Duo (Settings > Driving)' — a hinge-aware driving mode. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "1.5.0 版（2026-11-29）更新说明新增「Laptop mode for iPhone Duo（设置 › 驾驶）」—— hinge 感知的驾驶模式。DuoToday 首次收录。",
+  "editorial_score": 5,
+  "highlights": [
+   "1.5.0 App Store release notes: Laptop mode for iPhone Duo",
+   "Driving and flying simulator by Devpool, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.5.0, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "apextype-ai-keyboard",
+  "name_en": "ApexType AI Keyboard",
+  "name_zh": null,
+  "aliases": [
+   "ApexType"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 2.0.0 (2026-11-29) release notes: the unfolded iPhone Duo keyboard keeps side controls visible and frees more space when there are no suggestions; Compare Tones rewrites can be previewed on the unfolded Duo. The developer site (apexbyte.ai/apextype) confirms the Duo split keyboard. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "2.0.0 版（2026-11-29）更新说明：展开的 iPhone Duo 键盘在侧边控制可见、无建议时腾出更多空间，展开的 Duo 上可预览 Compare Tones 改写；开发者官网 apexbyte.ai/apextype 同步确认 Duo 分体键盘。DuoToday 首次收录。",
+  "editorial_score": 4,
+  "highlights": [
+   "2.0.0 App Store release notes: split keyboard on the unfolded iPhone Duo",
+   "AI keyboard by ApexByte Tech Inc., free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.0.0, 2026-11-29)",
+  "source_url": "https://apexbyte.ai/apextype",
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "lens-labeler",
+  "name_en": "Lens Labeler",
+  "name_zh": null,
+  "aliases": [
+   "Lens Labeler"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 3.0.1 (2026-11-29) release notes: 'Better layouts on the iPhone Duo: folded, open and half-open, upright and sideways'. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "3.0.1 版（2026-11-29）更新说明「Better layouts on the iPhone Duo: folded, open and half-open, upright and sideways」。DuoToday 首次收录。",
+  "editorial_score": 3,
+  "highlights": [
+   "3.0.1 App Store release notes: better layouts on iPhone Duo, folded, open and half-open",
+   "Label maker by Alejandro Barrera Rojas, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (3.0.1, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "whizap",
+  "name_en": "Whizap",
+  "name_zh": null,
+  "aliases": [
+   "Whizap"
+  ],
+  "store": "US",
+  "category": "travel",
+  "status": "adapted",
+  "adaptation_en": "Version 1.0.17 (2026-11-28) release notes: 'Improved layouts for iPhone Duo, including split-screen charger browsing, larger station photos'. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "1.0.17 版（2026-11-28）更新说明「Improved layouts for iPhone Duo, including split-screen charger browsing, larger station photos」。DuoToday 首次收录。",
+  "editorial_score": 3,
+  "highlights": [
+   "1.0.17 App Store release notes: improved iPhone Duo layouts, split-screen charger browsing",
+   "EV charging app by Whizap Limited, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.0.17, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "bussin",
+  "name_en": "Bussin'",
+  "name_zh": null,
+  "aliases": [
+   "Bussin"
+  ],
+  "store": "US",
+  "category": "travel",
+  "status": "adapted",
+  "adaptation_en": "Version 1.0.5 (2026-11-28) release notes: 'Improved the map and compass on iPhone Duo, including when you fold or unfold it'. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "1.0.5 版（2026-11-28）更新说明「Improved the map and compass on iPhone Duo, including when you fold or unfold it」。DuoToday 首次收录。",
+  "editorial_score": 3,
+  "highlights": [
+   "1.0.5 App Store release notes: improved map and compass on iPhone Duo",
+   "Transit app by durianbit, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.0.5, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "flux-living-art-wallpapers",
+  "name_en": "Flux — Living Art Wallpapers",
+  "name_zh": null,
+  "aliases": [
+   "Flux"
+  ],
+  "store": "US",
+  "category": "photo",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes add 'iPhone Duo Tabletop StandBy & Book Mode' — the Duo content is the StandBy clock's tabletop/book mode, not a main-interface adaptation. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明新增「iPhone Duo Tabletop StandBy & Book Mode」；本版 Duo 内容为 StandBy 时钟的桌面/书本模式，非主界面适配。DuoToday 首次收录。",
+  "editorial_score": 3,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo Tabletop StandBy & Book Mode",
+   "Living art wallpapers by 亚 张, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "where-was-i-my-travel-map",
+  "name_en": "Where was I? My Travel Map",
+  "name_zh": null,
+  "aliases": [
+   "Where was I?"
+  ],
+  "store": "US",
+  "category": "travel",
+  "status": "adapted",
+  "adaptation_en": "Version 7.1 (2026-11-28) release notes: 'On iPhone Duo, open your phone like a book to see the map beside your day's visits'; in tabletop mode the timeline scrolls below the map. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "7.1 版（2026-11-28）更新说明「On iPhone Duo, open your phone like a book to see the map beside your day's visits」，桌上模式时间线在地图下方滚动。DuoToday 首次收录。",
+  "editorial_score": 4,
+  "highlights": [
+   "7.1 App Store release notes: map beside your day's visits on iPhone Duo",
+   "Travel map by Weiren Hsiao, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (7.1, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "gigclick-metronome-setlist",
+  "name_en": "GigClick: Metronome, Setlist",
+  "name_zh": null,
+  "aliases": [
+   "GigClick"
+  ],
+  "store": "US",
+  "category": "music",
+  "status": "adapted",
+  "adaptation_en": "Version 1.3 (2026-11-29) release notes: 'GigClick now works on iPhone Duo, folded or open'. First Duo support recorded by VSS.",
+  "adaptation_zh": "1.3 版（2026-11-29）更新说明「GigClick now works on iPhone Duo, folded or open」。VSS 首次收录。",
+  "editorial_score": 3,
+  "highlights": [
+   "1.3 App Store release notes: 'GigClick now works on iPhone Duo, folded or open'",
+   "Metronome and setlist by MATTHEW PETER WHIMP, $0.99"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.3, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "gistory-live-voice-translator",
+  "name_en": "Gistory: Live Voice Translator",
+  "name_zh": null,
+  "aliases": [
+   "Gistory"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 1.1 (2026-11-28) release notes: 'Redesigned for iPhone Duo: open it for two pages, with recordings, collections and search side by side'; content stays clear of the crease when half-open.",
+  "adaptation_zh": "1.1 版（2026-11-28）更新说明「Redesigned for iPhone Duo: open it for two pages, with recordings, collections and search side by side」，半开时内容不压折痕。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.1 App Store release notes: redesigned for iPhone Duo — two pages side by side",
+   "Live voice translator by 福明 林, $4.99"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.1, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "hislinks-gay-dating-chat",
+  "name_en": "HisLinks: Gay Dating & Chat",
+  "name_zh": null,
+  "aliases": [
+   "HisLinks"
+  ],
+  "store": "CN",
+  "category": "social",
+  "status": "adapted",
+  "adaptation_en": "Version 1.2.7 (2026-11-29) release notes: 'Fully designed for iPhone Duo' — familiar layout on the cover screen; in portrait the inner screen's Explore shows more people at once; landscape uses two columns; half-open desktop mode keeps two columns clear of the crease. China-store exclusive. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "1.2.7 版（2026-11-29）更新说明首条「Fully designed for iPhone Duo」：外屏熟悉布局、内屏竖屏 Explore 一次看更多人、横屏左右双栏、半开桌面模式双栏自动避折痕；国区独占。DuoToday 首次收录。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.2.7 App Store release notes: fully designed for iPhone Duo",
+   "Dating and chat by Tingwei Hong, free; China-store exclusive"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.2.7, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "habolo",
+  "name_en": "Habolo",
+  "name_zh": "习惯养成打卡・自律目标",
+  "aliases": [
+   "Habolo"
+  ],
+  "store": "CN",
+  "category": "health",
+  "status": "adapted",
+  "adaptation_en": "Version 1.2 (2026-11-28) release notes: built for iPhone Duo — Desk mode (half-open, propped up as a dashboard), two columns when unfolded (the day on the left, habits and calendar on the right), and a tidier cover-screen layout. China-store exclusive. First Duo support recorded by DuoToday.",
+  "adaptation_zh": "1.2 版（2026-11-28）更新说明「为 iPhone Duo 打造：Desk mode（半开立起变看板）、展开两栏（左边一天、右边习惯及日历）、外屏布局更整洁」；国区独占。DuoToday 首次收录。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.2 App Store release notes: built for iPhone Duo — Desk mode and two-column layout",
+   "Habit tracker by Vasilii Bespalov, free; China-store exclusive"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.2, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-29"
  }
 ]

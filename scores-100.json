@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "scale": "score_100 = editorial_score (1-5) x 20",
  "method": "Pure linear rescale of the SCHEMA.md editorial_score; no per-app adjustments. See docs/SCORE-CARD-100.md.",
  "bands": {
@@ -10,13 +10,13 @@
   "20": "Poor"
  },
  "distribution": {
-  "100": 46,
-  "80": 92,
-  "60": 296,
+  "100": 47,
+  "80": 97,
+  "60": 301,
   "40": 3,
   "20": 1
  },
- "count": 438,
+ "count": 449,
  "apps": [
   {
    "slug": "100-days-after",
@@ -236,6 +236,17 @@
    "editorial_score_5": 3,
    "score_100": 60,
    "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "apextype-ai-keyboard",
+   "name_en": "ApexType AI Keyboard",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
    "credibility_tier": "verified"
   },
   {
@@ -495,6 +506,17 @@
    "slug": "breathe-4-7-8-breathing-us",
    "name_en": "Breathe: 4-7-8 Breathing",
    "name_zh": "Breathe: 呼吸训练",
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "bussin",
+   "name_en": "Bussin'",
+   "name_zh": null,
    "store": "US",
    "listed_on_site": false,
    "editorial_score_5": 3,
@@ -1372,6 +1394,17 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "flux-living-art-wallpapers",
+   "name_en": "Flux — Living Art Wallpapers",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "forgeplot-cn",
    "name_en": "Forgeplot",
    "name_zh": null,
@@ -1559,6 +1592,28 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "gigclick-metronome-setlist",
+   "name_en": "GigClick: Metronome, Setlist",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "gistory-live-voice-translator",
+   "name_en": "Gistory: Live Voice Translator",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "goldph",
    "name_en": "GoldPH – Daily Gold Prices",
    "name_zh": null,
@@ -1636,6 +1691,17 @@
    "credibility_tier": "reported"
   },
   {
+   "slug": "habolo",
+   "name_en": "Habolo",
+   "name_zh": "习惯养成打卡・自律目标",
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "halfsheet-browser-us",
    "name_en": "Halfsheet Browser",
    "name_zh": null,
@@ -1699,6 +1765,17 @@
    "editorial_score_5": 3,
    "score_100": 60,
    "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "hislinks-gay-dating-chat",
+   "name_en": "HisLinks: Gay Dating & Chat",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
    "credibility_tier": "verified"
   },
   {
@@ -2089,6 +2166,17 @@
   {
    "slug": "lens-browser-us",
    "name_en": "Lens: Simple, Private Browser",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "lens-labeler",
+   "name_en": "Lens Labeler",
    "name_zh": null,
    "store": "US",
    "listed_on_site": false,
@@ -4617,6 +4705,28 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "where-was-i-my-travel-map",
+   "name_en": "Where was I? My Travel Map",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "whizap",
+   "name_en": "Whizap",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "widgetsmith-cn",
    "name_en": "Widgetsmith",
    "name_zh": null,
@@ -4647,6 +4757,17 @@
    "editorial_score_5": 3,
    "score_100": 60,
    "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "world-simulation-drive-fly",
+   "name_en": "World Simulation: Drive & Fly",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 5,
+   "score_100": 100,
+   "band": "Excellent",
    "credibility_tier": "verified"
   },
   {
