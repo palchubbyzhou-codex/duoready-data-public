@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "scale": "score_100 = editorial_score (1-5) x 20",
  "method": "Pure linear rescale of the SCHEMA.md editorial_score; no per-app adjustments. See docs/SCORE-CARD-100.md.",
  "bands": {
@@ -10,13 +10,13 @@
   "20": "Poor"
  },
  "distribution": {
-  "100": 47,
-  "80": 97,
-  "60": 301,
+  "100": 49,
+  "80": 112,
+  "60": 308,
   "40": 3,
   "20": 1
  },
- "count": 449,
+ "count": 473,
  "apps": [
   {
    "slug": "100-days-after",
@@ -195,6 +195,28 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "airthings-cn",
+   "name_en": "Airthings",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "airthings-us",
+   "name_en": "Airthings",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "alipay",
    "name_en": "Alipay",
    "name_zh": "支付宝",
@@ -299,6 +321,28 @@
    "name_zh": null,
    "store": "US",
    "listed_on_site": true,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "asterex-password-manager-cn",
+   "name_en": "Asterex: Password Manager",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "asterex-password-manager-us",
+   "name_en": "Asterex: Password Manager",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
    "editorial_score_5": 4,
    "score_100": 80,
    "band": "Great",
@@ -511,6 +555,17 @@
    "editorial_score_5": 3,
    "score_100": 60,
    "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "brickd",
+   "name_en": "brickd",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
    "credibility_tier": "verified"
   },
   {
@@ -1130,6 +1185,28 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "devicebeat-cn",
+   "name_en": "DeviceBeat",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "devicebeat-us",
+   "name_en": "DeviceBeat",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "douyin",
    "name_en": "Douyin",
    "name_zh": "抖音",
@@ -1139,6 +1216,28 @@
    "score_100": 20,
    "band": "Poor",
    "credibility_tier": "reported"
+  },
+  {
+   "slug": "e6bjet-cn",
+   "name_en": "E6BJet",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "e6bjet-us",
+   "name_en": "E6BJet",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
   },
   {
    "slug": "ebay-us",
@@ -1336,6 +1435,17 @@
    "editorial_score_5": 3,
    "score_100": 60,
    "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "flickme-one-hand-keyboard",
+   "name_en": "FlickMe: One-Hand Keyboard",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 5,
+   "score_100": 100,
+   "band": "Excellent",
    "credibility_tier": "verified"
   },
   {
@@ -2186,6 +2296,72 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "lintie-duobaotabei-cn",
+   "name_en": null,
+   "name_zh": "i临帖-多宝塔碑",
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "lintie-duobaotabei-us",
+   "name_en": null,
+   "name_zh": "i临帖-多宝塔碑",
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "lintie-jiuchenggong-cn",
+   "name_en": null,
+   "name_zh": "i临帖-九成宫",
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "lintie-jiuchenggong-us",
+   "name_en": null,
+   "name_zh": "i临帖-九成宫",
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "lintie-lantingxu-cn",
+   "name_en": null,
+   "name_zh": "i临帖-兰亭序",
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "lintie-lantingxu-us",
+   "name_en": null,
+   "name_zh": "i临帖-兰亭序",
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "liteschedule-cn",
    "name_en": "LiteSchedule",
    "name_zh": "轻课表-极简Watch课程表",
@@ -2232,6 +2408,17 @@
   {
    "slug": "lunar-silver-star-story-touch-us",
    "name_en": "Lunar Silver Star Story Touch",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "luxa-raw-pro-camera",
+   "name_en": "Luxa RAW Pro Camera",
    "name_zh": null,
    "store": "US",
    "listed_on_site": false,
@@ -3407,6 +3594,28 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "purescan-doc-scanner-cn",
+   "name_en": "PureScan Doc Scanner",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "purescan-doc-scanner-us",
+   "name_en": "PureScan Doc Scanner",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "qq",
    "name_en": "QQ",
    "name_zh": null,
@@ -3558,6 +3767,28 @@
    "editorial_score_5": 2,
    "score_100": 40,
    "band": "Limited",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "relictus-coin-collection-cn",
+   "name_en": "Relictus – Coin Collection",
+   "name_zh": null,
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "relictus-coin-collection-us",
+   "name_en": "Relictus – Coin Collection",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 4,
+   "score_100": 80,
+   "band": "Great",
    "credibility_tier": "verified"
   },
   {
@@ -3811,6 +4042,17 @@
    "editorial_score_5": 4,
    "score_100": 80,
    "band": "Great",
+   "credibility_tier": "verified"
+  },
+  {
+   "slug": "skyby",
+   "name_en": "Skyby: What Plane Is Above Me?",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 5,
+   "score_100": 100,
+   "band": "Excellent",
    "credibility_tier": "verified"
   },
   {
@@ -4419,6 +4661,17 @@
    "credibility_tier": "verified"
   },
   {
+   "slug": "tuck-brain-dump-notes",
+   "name_en": "tuck: brain dump notes & to-do",
+   "name_zh": null,
+   "store": "US",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
+  },
+  {
    "slug": "typedraw",
    "name_en": "TypeDraw",
    "name_zh": null,
@@ -4835,6 +5088,17 @@
    "score_100": 80,
    "band": "Great",
    "credibility_tier": "reported"
+  },
+  {
+   "slug": "xunlei",
+   "name_en": "Xunlei",
+   "name_zh": "迅雷",
+   "store": "CN",
+   "listed_on_site": false,
+   "editorial_score_5": 3,
+   "score_100": 60,
+   "band": "Good",
+   "credibility_tier": "verified"
   },
   {
    "slug": "yelp",

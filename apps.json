@@ -2492,15 +2492,17 @@
   "store": "CN",
   "category": "music",
   "status": "adapted",
-  "adaptation_en": null,
-  "adaptation_zh": null,
+  "adaptation_en": "App Store release notes (3.6.1) list iPhone Duo support; no layout detail published.",
+  "adaptation_zh": "更新说明（3.6.1）列出支持 iPhone Duo；未公布布局细节。",
   "editorial_score": 3,
-  "highlights": [],
+  "highlights": [
+   "3.6.1 App Store release notes: iPhone Duo support"
+  ],
   "listed_on_site": true,
-  "source_name": "爱范儿 ifanr — 首发｜我们用了一周的 iPhone Duo (2026-10-22)",
-  "source_url": "https://www.ifanr.com/1685251",
+  "source_name": "App Store release notes (3.6.1, 2026-11-30)",
+  "source_url": null,
   "credibility_tier": "reported",
-  "date_verified": "2026-10-27"
+  "date_verified": "2026-11-30"
  },
  {
   "slug": "bear-cn",
@@ -10212,5 +10214,557 @@
   "source_url": null,
   "credibility_tier": "verified",
   "date_verified": "2026-11-29"
+ },
+ {
+  "slug": "airthings-us",
+  "name_en": "Airthings",
+  "name_zh": null,
+  "aliases": [
+   "Airthings"
+  ],
+  "store": "US",
+  "category": "health",
+  "status": "adapted",
+  "adaptation_en": "Version 8.1.12 (2026-11-30) release notes: 'Support for iPhone Duo added.' No layout detail published.",
+  "adaptation_zh": "8.1.12 版（2026-11-30）更新说明「Support for iPhone Duo added」；未公布布局细节。",
+  "editorial_score": 3,
+  "highlights": [
+   "8.1.12 App Store release notes: iPhone Duo support added",
+   "Air quality monitor by Airthings ASA, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (8.1.12, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "airthings-cn",
+  "name_en": "Airthings",
+  "name_zh": null,
+  "aliases": [
+   "Airthings"
+  ],
+  "store": "CN",
+  "category": "health",
+  "status": "adapted",
+  "adaptation_en": "Version 8.1.12 (2026-11-30) release notes: 'Support for iPhone Duo added.' No layout detail published.",
+  "adaptation_zh": "8.1.12 版（2026-11-30）更新说明「Support for iPhone Duo added」；未公布布局细节。",
+  "editorial_score": 3,
+  "highlights": [
+   "8.1.12 App Store release notes: iPhone Duo support added",
+   "Air quality monitor by Airthings ASA, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (8.1.12, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "brickd",
+  "name_en": "brickd",
+  "name_zh": null,
+  "aliases": [
+   "brickd"
+  ],
+  "store": "US",
+  "category": "games",
+  "status": "adapted",
+  "adaptation_en": "Version 2.0.76 (2026-11-30) release notes: iPhone Duo and iPad support — 'The layout and navigation adapt as you fold, unfold, or rotate iPhone Duo.'",
+  "adaptation_zh": "2.0.76 版（2026-11-30）更新说明专条：iPhone Duo 与 iPad 支持，「布局与导航随折叠、展开或旋转自适应」。",
+  "editorial_score": 4,
+  "highlights": [
+   "2.0.76 App Store release notes: Duo layout and navigation adapt as you fold, unfold or rotate",
+   "Brick-building game by Gregory Avola, free; not on the China store"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.0.76, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "asterex-password-manager-us",
+  "name_en": "Asterex: Password Manager",
+  "name_zh": null,
+  "aliases": [
+   "Asterex"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 3.0.10 (2026-11-30) release notes: 'made for iPhone Duo' — swap and resize the list and the item in a two-pane layout.",
+  "adaptation_zh": "3.0.10 版（2026-11-30）更新说明「is made for iPhone Duo」+ 专条「Made for iPhone Duo: swap and resize the list and the item」。",
+  "editorial_score": 4,
+  "highlights": [
+   "3.0.10 App Store release notes: made for iPhone Duo, two-pane list and item",
+   "Password manager by Yaw Boamah, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (3.0.10, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "asterex-password-manager-cn",
+  "name_en": "Asterex: Password Manager",
+  "name_zh": null,
+  "aliases": [
+   "Asterex"
+  ],
+  "store": "CN",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 3.0.10 (2026-11-30) release notes: 'made for iPhone Duo' — swap and resize the list and the item in a two-pane layout.",
+  "adaptation_zh": "3.0.10 版（2026-11-30）更新说明「is made for iPhone Duo」+ 专条「Made for iPhone Duo: swap and resize the list and the item」。",
+  "editorial_score": 4,
+  "highlights": [
+   "3.0.10 App Store release notes: made for iPhone Duo, two-pane list and item",
+   "Password manager by Yaw Boamah, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (3.0.10, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "flickme-one-hand-keyboard",
+  "name_en": "FlickMe: One-Hand Keyboard",
+  "name_zh": null,
+  "aliases": [
+   "FlickMe"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 1.2.3 (2026-11-30) release notes: on iPhone Duo, swipe outside the keys in either direction to move the keyboard to the other side — a Duo-specific keyboard interaction.",
+  "adaptation_zh": "1.2.3 版（2026-11-30）更新说明：在 iPhone Duo 上，向键外任一方向滑动即可把键盘移到另一侧。",
+  "editorial_score": 5,
+  "highlights": [
+   "1.2.3 App Store release notes: Duo-specific swipe to move the keyboard to the other side",
+   "One-hand keyboard by Bitta, Inc., $2.99; not on the China store"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.2.3, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "tuck-brain-dump-notes",
+  "name_en": "tuck: brain dump notes & to-do",
+  "name_zh": null,
+  "aliases": [
+   "tuck"
+  ],
+  "store": "US",
+  "category": "productivity",
+  "status": "adapted",
+  "adaptation_en": "Version 2.0.2 (2026-11-29) release notes: on iPhone Duo, the first run shows what the fold is for — 'jot it closed, open it sorted, shut it and it's in.'",
+  "adaptation_zh": "2.0.2 版（2026-11-29）更新说明：在 iPhone Duo 上首次启动即展示折叠的用途——「合上速记，展开已整理，关上即保存」。",
+  "editorial_score": 3,
+  "highlights": [
+   "2.0.2 App Store release notes: fold-aware first run on iPhone Duo",
+   "Brain-dump notes and to-do by Rehaan Patel, free; not on the China store"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.0.2, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "e6bjet-us",
+  "name_en": "E6BJet",
+  "name_zh": null,
+  "aliases": [
+   "E6BJet"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 2.80 (2026-11-29) release notes: 'Adapted for the iPhone Duo.' The developer's site (e6bjet.com) confirmed the adaptation on 2026-11-30.",
+  "adaptation_zh": "2.80 版（2026-11-29）更新说明「Adapted for the iPhone Duo」；开发者官网 e6bjet.com 于 11 月 30 日发文确认。",
+  "editorial_score": 3,
+  "highlights": [
+   "2.80 App Store release notes: adapted for iPhone Duo",
+   "E6B flight computer by Wolf Seldner, $5.99"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.80, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "e6bjet-cn",
+  "name_en": "E6BJet",
+  "name_zh": null,
+  "aliases": [
+   "E6BJet"
+  ],
+  "store": "CN",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 2.80 (2026-11-29) release notes: 'Adapted for the iPhone Duo.' The developer's site (e6bjet.com) confirmed the adaptation on 2026-11-30.",
+  "adaptation_zh": "2.80 版（2026-11-29）更新说明「Adapted for the iPhone Duo」；开发者官网 e6bjet.com 于 11 月 30 日发文确认。",
+  "editorial_score": 3,
+  "highlights": [
+   "2.80 App Store release notes: adapted for iPhone Duo",
+   "E6B flight computer by Wolf Seldner, $5.99"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.80, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "devicebeat-us",
+  "name_en": "DeviceBeat",
+  "name_zh": null,
+  "aliases": [
+   "DeviceBeat"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 1.1.0 (2026-11-29) release notes: full iPhone Duo foldable support — dual-column layout along the crease, a vertical side toolbar and tab bar on the cover screen, and page continuity when folding or unfolding.",
+  "adaptation_zh": "1.1.0 版（2026-11-29）更新说明：完整支持 iPhone Duo 折叠——沿折痕双栏布局、外屏竖向侧边工具栏与标签栏、折叠切换保持页面连续。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.1.0 App Store release notes: full iPhone Duo foldable support",
+   "Device info app by 玉琴 孙, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.1.0, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "devicebeat-cn",
+  "name_en": "DeviceBeat",
+  "name_zh": null,
+  "aliases": [
+   "DeviceBeat"
+  ],
+  "store": "CN",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 1.1.0 (2026-11-29) release notes: full iPhone Duo foldable support — dual-column layout along the crease, a vertical side toolbar and tab bar on the cover screen, and page continuity when folding or unfolding.",
+  "adaptation_zh": "1.1.0 版（2026-11-29）更新说明：完整支持 iPhone Duo 折叠——沿折痕双栏布局、外屏竖向侧边工具栏与标签栏、折叠切换保持页面连续。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.1.0 App Store release notes: full iPhone Duo foldable support",
+   "Device info app by 玉琴 孙, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.1.0, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "luxa-raw-pro-camera",
+  "name_en": "Luxa RAW Pro Camera",
+  "name_zh": null,
+  "aliases": [
+   "Luxa"
+  ],
+  "store": "US",
+  "category": "photo",
+  "status": "adapted",
+  "adaptation_en": "Version 2.1.0 (2026-11-29) release notes: 'Deeply optimized for iPhone Duo, so Luxa fits the device's display and camera.' No layout detail published.",
+  "adaptation_zh": "2.1.0 版（2026-11-29）更新说明「Deeply optimized for iPhone Duo」；未公布布局细节。",
+  "editorial_score": 3,
+  "highlights": [
+   "2.1.0 App Store release notes: deeply optimized for iPhone Duo",
+   "RAW pro camera by 照 陈, free; not on the China store"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.1.0, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "relictus-coin-collection-us",
+  "name_en": "Relictus – Coin Collection",
+  "name_zh": null,
+  "aliases": [
+   "Relictus"
+  ],
+  "store": "US",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 1.3.6 (2026-11-29) release notes: on iPad and the unfolded iPhone Duo, the title and details appear on the right — a two-pane layout.",
+  "adaptation_zh": "1.3.6 版（2026-11-29）更新说明：在 iPad 与展开的 iPhone Duo 上，标题与详情显示在右侧。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.3.6 App Store release notes: two-pane title and details on unfolded Duo",
+   "Coin collection app by Roman Keller, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.3.6, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "relictus-coin-collection-cn",
+  "name_en": "Relictus – Coin Collection",
+  "name_zh": null,
+  "aliases": [
+   "Relictus"
+  ],
+  "store": "CN",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 1.3.6 (2026-11-29) release notes: on iPad and the unfolded iPhone Duo, the title and details appear on the right — a two-pane layout.",
+  "adaptation_zh": "1.3.6 版（2026-11-29）更新说明：在 iPad 与展开的 iPhone Duo 上，标题与详情显示在右侧。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.3.6 App Store release notes: two-pane title and details on unfolded Duo",
+   "Coin collection app by Roman Keller, free"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.3.6, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "skyby",
+  "name_en": "Skyby: What Plane Is Above Me?",
+  "name_zh": null,
+  "aliases": [
+   "Skyby"
+  ],
+  "store": "US",
+  "category": "travel",
+  "status": "adapted",
+  "adaptation_en": "Version 2.3 (2026-11-29) release notes: an exclusive iPhone Duo feature — in laptop (half-open) mode the bottom screen becomes a map of the day's captured flight paths, with four-way rotation.",
+  "adaptation_zh": "2.3 版（2026-11-29）更新说明：iPhone Duo 专属功能——半开笔记本模式下，底屏变当日捕获航线地图，支持四向旋转。",
+  "editorial_score": 5,
+  "highlights": [
+   "2.3 App Store release notes: exclusive iPhone Duo laptop-mode map",
+   "Plane tracker by Steve Peters, free; not on the China store"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (2.3, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "purescan-doc-scanner-us",
+  "name_en": "PureScan Doc Scanner",
+  "name_zh": null,
+  "aliases": [
+   "PureScan"
+  ],
+  "store": "US",
+  "category": "productivity",
+  "status": "adapted",
+  "adaptation_en": "Version 1.11.29 (2026-11-29) release notes: wide split workbench for macOS, iPad and the unfolded iPhone Duo — a full-height live sheet on the left and a paper/take/export inspector on the right.",
+  "adaptation_zh": "1.11.29 版（2026-11-29）更新说明：为 macOS、iPad 与展开的 iPhone Duo 准备的宽幅分屏工作台——左侧整高实时文稿、右侧纸张/拍摄/导出检查器。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.11.29 App Store release notes: wide split workbench on unfolded Duo",
+   "Doc scanner by Chien Yu Wang, $1.99 / ¥15"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.11.29, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "purescan-doc-scanner-cn",
+  "name_en": "PureScan Doc Scanner",
+  "name_zh": null,
+  "aliases": [
+   "PureScan"
+  ],
+  "store": "CN",
+  "category": "productivity",
+  "status": "adapted",
+  "adaptation_en": "Version 1.11.29 (2026-11-29) release notes: wide split workbench for macOS, iPad and the unfolded iPhone Duo — a full-height live sheet on the left and a paper/take/export inspector on the right.",
+  "adaptation_zh": "1.11.29 版（2026-11-29）更新说明：为 macOS、iPad 与展开的 iPhone Duo 准备的宽幅分屏工作台——左侧整高实时文稿、右侧纸张/拍摄/导出检查器。",
+  "editorial_score": 4,
+  "highlights": [
+   "1.11.29 App Store release notes: wide split workbench on unfolded Duo",
+   "Doc scanner by Chien Yu Wang, $1.99 / ¥15"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (1.11.29, 2026-11-29)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "lintie-jiuchenggong-us",
+  "name_en": null,
+  "name_zh": "i临帖-九成宫",
+  "aliases": [
+   "i临帖-九成宫"
+  ],
+  "store": "US",
+  "category": "education",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes: supports iPhone Duo — view rubbings, practice Ouyang Xun regular script and engrave seals on the unfolded inner screen.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明「支援 iPhone Duo，可在展開的內螢幕上欣賞碑拓、臨寫歐楷與刻印」。",
+  "editorial_score": 4,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo support on the unfolded inner screen",
+   "Calligraphy practice app by 小龙 高, ¥8.00"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "lintie-jiuchenggong-cn",
+  "name_en": null,
+  "name_zh": "i临帖-九成宫",
+  "aliases": [
+   "i临帖-九成宫"
+  ],
+  "store": "CN",
+  "category": "education",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes: supports iPhone Duo — view rubbings, practice Ouyang Xun regular script and engrave seals on the unfolded inner screen.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明「支援 iPhone Duo，可在展開的內螢幕上欣賞碑拓、臨寫歐楷與刻印」。",
+  "editorial_score": 4,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo support on the unfolded inner screen",
+   "Calligraphy practice app by 小龙 高, ¥8.00"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "lintie-lantingxu-us",
+  "name_en": null,
+  "name_zh": "i临帖-兰亭序",
+  "aliases": [
+   "i临帖-兰亭序"
+  ],
+  "store": "US",
+  "category": "education",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes: supports iPhone Duo — compare four versions of the Lanting Xu column by column on the unfolded inner screen, and practice single characters against the Shenlong version.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明「支援 iPhone Duo，可在展開的內螢幕上逐列比較四種《蘭亭序》，也可對照神龍本臨寫單字」。",
+  "editorial_score": 4,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo support on the unfolded inner screen",
+   "Calligraphy practice app by 小龙 高, ¥8.00"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "lintie-lantingxu-cn",
+  "name_en": null,
+  "name_zh": "i临帖-兰亭序",
+  "aliases": [
+   "i临帖-兰亭序"
+  ],
+  "store": "CN",
+  "category": "education",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes: supports iPhone Duo — compare four versions of the Lanting Xu column by column on the unfolded inner screen, and practice single characters against the Shenlong version.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明「支援 iPhone Duo，可在展開的內螢幕上逐列比較四種《蘭亭序》，也可對照神龍本臨寫單字」。",
+  "editorial_score": 4,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo support on the unfolded inner screen",
+   "Calligraphy practice app by 小龙 高, ¥8.00"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "lintie-duobaotabei-us",
+  "name_en": null,
+  "name_zh": "i临帖-多宝塔碑",
+  "aliases": [
+   "i临帖-多宝塔碑"
+  ],
+  "store": "US",
+  "category": "education",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes: supports iPhone Duo — read the stele, practice calligraphy and engrave seals on the unfolded inner screen.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明「支援 iPhone Duo，可在展開的內螢幕上讀碑、臨寫與刻印」。",
+  "editorial_score": 4,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo support on the unfolded inner screen",
+   "Calligraphy practice app by 小龙 高, ¥8.00"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "lintie-duobaotabei-cn",
+  "name_en": null,
+  "name_zh": "i临帖-多宝塔碑",
+  "aliases": [
+   "i临帖-多宝塔碑"
+  ],
+  "store": "CN",
+  "category": "education",
+  "status": "adapted",
+  "adaptation_en": "Version 4.0 (2026-11-28) release notes: supports iPhone Duo — read the stele, practice calligraphy and engrave seals on the unfolded inner screen.",
+  "adaptation_zh": "4.0 版（2026-11-28）更新说明「支援 iPhone Duo，可在展開的內螢幕上讀碑、臨寫與刻印」。",
+  "editorial_score": 4,
+  "highlights": [
+   "4.0 App Store release notes: iPhone Duo support on the unfolded inner screen",
+   "Calligraphy practice app by 小龙 高, ¥8.00"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (4.0, 2026-11-28)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
+ },
+ {
+  "slug": "xunlei",
+  "name_en": "Xunlei",
+  "name_zh": "迅雷",
+  "aliases": [
+   "迅雷"
+  ],
+  "store": "CN",
+  "category": "utilities",
+  "status": "adapted",
+  "adaptation_en": "Version 25.3.00 (2026-11-30) release notes lead with iPhone Duo adaptation. No layout detail published.",
+  "adaptation_zh": "25.3.00 版（2026-11-30）更新说明首条「iPhoneDuo适配；」；未公布布局细节。",
+  "editorial_score": 3,
+  "highlights": [
+   "25.3.00 App Store release notes: iPhone Duo adaptation",
+   "Download manager and cloud drive by Shenzhen Xunlei Network Technology Co., Ltd., free; China-store exclusive"
+  ],
+  "listed_on_site": false,
+  "source_name": "App Store release notes (25.3.00, 2026-11-30)",
+  "source_url": null,
+  "credibility_tier": "verified",
+  "date_verified": "2026-11-30"
  }
 ]
