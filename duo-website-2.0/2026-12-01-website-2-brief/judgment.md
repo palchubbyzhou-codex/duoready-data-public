@@ -13,3 +13,11 @@
 - 风险 1：下线边界。采集（tracker / 兼容性更新）和通知 / 直播 / Ask Chubby 的任务要先在 Phase 0 画清，删错一个 cron 就断了主业数据。
 - 风险 2：新概念图把 Tracker 标成 “Real-Time Stock”，实际是 5 分钟快照，不能跟着图写实时；三张独立应用卡仍是虚构示意，首发空状态只能放 SawThis 加招募文案。
 - 最小路径：审计（只读）→ 建分支 feature/duoready-website-2 → 前端删旧入口（开发环境验）→ 首页按新图重做（只接真实数据）→ Indie 用数据文件加投稿表单走人工审核 → Studio 静态咨询页 → SEO / 回归 / 截图 → 未经 Jie 批准不上生产。
+
+---
+
+## 2026-12-02 更新（Jie 亲口定方向，上述“风险 2”的张力已解开）
+
+- 首页 Studio 优先是故意的，不是排版失误：这是给 tracker 下线的一次探视。网站未来主营 app 出海服务，tracker 只剩流量入口、约两个月后停。
+- 他的判断：开发者正在往下游走，普通人都有能力展示自己（类比抖音刚开始的时候）。AI 把做 App 的门槛打下来了，稀缺的是被看见——这正是 Studio / Indie 的生意。
+- 对 Codex 的约束：**不要把 Hero 改回 tracker 优先**。Hero 保持 Studio 优先，tracker 保留为入口即可；Studio 板块用已定稿的双语文案（studio-tagline.md）。
